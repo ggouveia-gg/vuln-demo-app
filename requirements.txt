@@ -1,0 +1,14 @@
+Flask==1.1.1
+requests==2.20.0
+Jinja2==2.10
+PyYAML==5.1
+Pillow==6.0.0
+Django==2.2.0
+cryptography==2.3
+paramiko==2.4.0
+urllib3==1.24.1
+SQLAlchemy==1.2.0
+Werkzeug==0.16.0
+itsdangerous==1.1.0
+MarkupSafe==1.1.0
+certifi==2019.3.9
